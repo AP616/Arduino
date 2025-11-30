@@ -1,0 +1,9 @@
+{
+  "cpu": {
+    "fqbn": "arduino:mbed_rp2040:pico",
+    "name": "Raspberry Pi Pico",
+    "type": "serial"
+  },
+  "secrets": [],
+  "included_libs": []
+}
